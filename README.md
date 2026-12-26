@@ -1,6 +1,6 @@
-This is my collection of miscellaneous 3d-models not worthy of their own repository.
+This is my collection of miscellaneous 3d-models that are not worthy of their own repository.
 
-Most are validated by 3d-printing them.
+I validated most of them by 3d-printing them.
 
 Some examples:
 

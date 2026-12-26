@@ -8,15 +8,15 @@ Support: no
 
 # Print instructions combined
 
-Print the combined version when scaling giant model below 50%.
+Print the combined version when you scale the giant model below 50%.
 
 Layer height: 0.1mm
 
-Support: yes, use the support stl.
+Support: yes, use the support STL.
 
 # Result
 
-Printed in half scale.
+Printed at half scale.
 
 ![](Giant%20UM2%20Nozzle%20half%20scale.jpg)
 

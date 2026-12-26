@@ -1,4 +1,4 @@
-This thing blocks a door mail slot from entering pieces of fireworks while allowing thin mail.
+This thing keeps fireworks out of your door mail slot, but lets thin mail through.
 
 This thing fits a mail slot with inner dimensions of 280x65x30mm.
 
@@ -7,7 +7,11 @@ This thing fits a mail slot with inner dimensions of 280x65x30mm.
 Print like this:
 ![](Door%20mail%20slot%20blocker%20print%20orientation.png)
 
-Put thing in mailslot with text on thing facing outside. Use 3mm drill to make 2 holes in your door using the thing holes as a template.\
-Drop m3 locknut in the slots. Use M3x30 screw to lock thing in mailslot into the drilled holes.
+Mount it like this:
 
-Do not forget to remove thing after new year's day.
+1. Put the thing in the mail slot with its text facing outside.
+2. Drill 2 holes in your door with a 3mm drill. Use the holes in the thing as a template.
+3. Drop M3 locknuts in the slots.
+4. Put M3x30 screws through the drilled holes to lock the thing in the mail slot.
+
+Do not forget to remove the thing after New Year's Day.
